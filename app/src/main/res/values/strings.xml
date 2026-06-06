@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">kareem-J-AbuLaban-1320224828</string>
+
+    <string name="text_view">LogIn</string>
+    <string name="but_view">Login</string>
+    <string name="but_exit">Exit</string>
+    <string name="ed_email">Email</string>
+    <string name="ed_password">Password</string>
+
+
+
+
+    <string name="item_light">Light</string>
+    <string name="item_system">System</string>
+    <string name="item_night">Night</string>
+
+    <string name="txt_frg1">First View</string>
+    <string name="txt_frg2">Second View</string>
+    <string name="txt_frg3">Third View</string>
+    <string name="txt_mode">Set Mode</string>
+
+
+</resources>
